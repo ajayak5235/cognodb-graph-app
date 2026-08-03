@@ -1,0 +1,16 @@
+{
+  "name": "cognodb-graph-demo",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "start": "concurrently \"npm --workspace backend run start\" \"npm --workspace frontend run dev\"",
+    "install:all": "npm install",
+    "seed": "npm --workspace backend run seed"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
