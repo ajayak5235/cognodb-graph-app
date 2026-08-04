@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const baseURL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:4000/api';
+const baseURL = 'https://cognodb-graph-app.vercel.app/api';
 const api = axios.create({ baseURL });
 
 export async function searchEntities(term) {
